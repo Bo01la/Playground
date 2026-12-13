@@ -17,5 +17,4 @@
     <enableEinsteinGptPlatform>true</enableEinsteinGptPlatform>
     <enableEnhancedPromptSecurity>false</enableEnhancedPromptSecurity>
     <enablePBJinjaSyntaxBeta>false</enablePBJinjaSyntaxBeta>
-    <enablePBPreviewStartsWith>false</enablePBPreviewStartsWith>
 </EinsteinGptSettings>

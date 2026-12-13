@@ -13,7 +13,6 @@
     <isDeviceFlowEnabled>false</isDeviceFlowEnabled>
     <isEnforceRefreshTokenTTL>true</isEnforceRefreshTokenTTL>
     <isIntrospectAllTokens>false</isIntrospectAllTokens>
-    <isMtlsEnabled>false</isMtlsEnabled>
     <isNamedUserJwtEnabled>false</isNamedUserJwtEnabled>
     <isPkceRequired>true</isPkceRequired>
     <isRefreshTokenRotationEnabled>true</isRefreshTokenRotationEnabled>

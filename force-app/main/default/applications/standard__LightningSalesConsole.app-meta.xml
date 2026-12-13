@@ -1,5 +1,13 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <CustomApplication xmlns="http://soap.sforce.com/2006/04/metadata">
+    <actionOverrides>
+        <actionName>Tab</actionName>
+        <content>Home_Page_Default</content>
+        <formFactor>Large</formFactor>
+        <skipRecordTypeSelect>false</skipRecordTypeSelect>
+        <type>Flexipage</type>
+        <pageOrSobjectType>standard-home</pageOrSobjectType>
+    </actionOverrides>
     <formFactors>Small</formFactors>
     <formFactors>Large</formFactors>
     <isNavAutoTempTabsDisabled>false</isNavAutoTempTabsDisabled>
@@ -28,6 +36,8 @@
     <tabs>claim_line_item__c</tabs>
     <tabs>Position__c</tabs>
     <tabs>Employee__c</tabs>
+    <tabs>Pre_Authorization_Request__c</tabs>
+    <tabs>Provider__c</tabs>
     <uiType>Lightning</uiType>
     <utilityBar>LightningSalesConsole_UtilityBar</utilityBar>
     <workspaceConfig>
@@ -38,7 +48,13 @@
             <tab>Position__c</tab>
         </mappings>
         <mappings>
+            <tab>Pre_Authorization_Request__c</tab>
+        </mappings>
+        <mappings>
             <tab>Pre_Authorization__c</tab>
+        </mappings>
+        <mappings>
+            <tab>Provider__c</tab>
         </mappings>
         <mappings>
             <tab>claim__c</tab>

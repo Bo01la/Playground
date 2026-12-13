@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Total financial limit allowed per calendar year. --></help>
+    <label><!-- Yearly Limit --></label>
+    <name>Yearly_Limit__c</name>
+</CustomFieldTranslation>

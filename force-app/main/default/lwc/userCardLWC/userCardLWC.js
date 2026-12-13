@@ -7,7 +7,7 @@ import { getFieldValue, getRecord } from "lightning/uiRecordApi";
 import USER_ID from "@salesforce/user/Id";
 
 import FIRST_NAME_FIELD from "@salesforce/schema/User.FirstName";
-import EMAIL_FIELD from "@salesforce/schema/User.EMAIL";
+import EMAIL_FIELD from "@salesforce/schema/User.Email";
 
 const fields = [FIRST_NAME_FIELD, EMAIL_FIELD];
 

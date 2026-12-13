@@ -5,7 +5,6 @@
     <enableAssetSharing>true</enableAssetSharing>
     <enableCommunityUserVisibility>false</enableCommunityUserVisibility>
     <enableExternalSharingModel>true</enableExternalSharingModel>
-    <enableKeepManualSharesOnTransfer>false</enableKeepManualSharesOnTransfer>
     <enableManagerGroups>false</enableManagerGroups>
     <enableManualUserRecordSharing>false</enableManualUserRecordSharing>
     <enablePortalUserCaseSharing>true</enablePortalUserCaseSharing>

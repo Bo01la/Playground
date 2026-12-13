@@ -7,9 +7,6 @@
         <locationY>0</locationY>
         <actionName>flowruntime:openAPage</actionName>
         <actionType>lwcComponent</actionType>
-        <connector>
-            <targetReference>END_ELEMENT_4</targetReference>
-        </connector>
         <flowTransactionModel>CurrentTransaction</flowTransactionModel>
         <inputParameters>
             <name>pageType</name>
@@ -47,16 +44,6 @@
       >{&quot;location&quot;:&quot;top&quot;,&quot;type&quot;:&quot;simple&quot;}</stringValue>
         </value>
     </customProperties>
-    <ends>
-        <name>END_ELEMENT_4</name>
-        <locationX>0</locationX>
-        <locationY>0</locationY>
-    </ends>
-    <ends>
-        <name>END_ELEMENT_5</name>
-        <locationX>0</locationX>
-        <locationY>0</locationY>
-    </ends>
     <environments>Default</environments>
     <interviewLabel
   >Add Pre-authorization Request {!$Flow.CurrentDateTime}</interviewLabel>
@@ -183,9 +170,6 @@
         <allowBack>true</allowBack>
         <allowFinish>true</allowFinish>
         <allowPause>false</allowPause>
-        <connector>
-            <targetReference>END_ELEMENT_5</targetReference>
-        </connector>
         <fields>
             <name>Error_Message</name>
             <fieldText

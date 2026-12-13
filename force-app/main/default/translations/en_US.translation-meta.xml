@@ -1,28 +1,109 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8" ?>
 <Translations xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customApplications>
+        <label><!-- Insurance/provider system --></label>
+        <name>InsuranceProvider_system</name>
+    </customApplications>
+    <customApplications>
+        <label><!-- Real Estate --></label>
+        <name>Real_Estate</name>
+    </customApplications>
+    <flowDefinitions>
+        <flows>
+            <screens>
+                <fields>
+                    <name>Error_Message</name>
+                </fields>
+                <name>Error</name>
+            </screens>
+            <screens>
+                <fields>
+                    <name>el_0</name>
+                </fields>
+                <name>Screen_1</name>
+            </screens>
+            <screens>
+                <fields>
+                    <name>Name</name>
+                </fields>
+                <name>Screen_2</name>
+            </screens>
+            <screens>
+                <fields>
+                    <name>el_1</name>
+                </fields>
+                <fields>
+                    <name>el_2</name>
+                </fields>
+                <fields>
+                    <name>el_3</name>
+                </fields>
+                <fields>
+                    <name>el_4</name>
+                </fields>
+                <fields>
+                    <name>el_5</name>
+                </fields>
+                <fields>
+                    <name>el_6</name>
+                </fields>
+                <fields>
+                    <name>requested_amount</name>
+                </fields>
+                <name>Screen_3</name>
+            </screens>
+            <screens>
+                <fields>
+                    <inputParameters>
+                        <name>contentDocIds</name>
+                        <value />
+                    </inputParameters>
+                    <inputParameters>
+                        <name>contentVersionIds</name>
+                        <value />
+                    </inputParameters>
+                    <inputParameters>
+                        <name>label</name>
+                        <value />
+                    </inputParameters>
+                    <inputParameters>
+                        <name>multiple</name>
+                        <value />
+                    </inputParameters>
+                    <inputParameters>
+                        <name>recordId</name>
+                        <value />
+                    </inputParameters>
+                    <name>add_reports</name>
+                </fields>
+                <name>screen_4</name>
+            </screens>
+        </flows>
+        <fullName>Add_Pre_authorization_Request</fullName>
+    </flowDefinitions>
     <flowDefinitions>
         <flows>
             <screens>
                 <fields>
                     <inputParameters>
                         <name>columns</name>
-                        <value/>
+                        <value />
                     </inputParameters>
                     <inputParameters>
                         <name>isShowSearchBar</name>
-                        <value/>
+                        <value />
                     </inputParameters>
                     <inputParameters>
                         <name>label</name>
-                        <value/>
+                        <value />
                     </inputParameters>
                     <inputParameters>
                         <name>minRowSelection</name>
-                        <value/>
+                        <value />
                     </inputParameters>
                     <inputParameters>
                         <name>selectionMode</name>
-                        <value/>
+                        <value />
                     </inputParameters>
                     <name>retrieved_claims</name>
                 </fields>
@@ -38,15 +119,15 @@
                 <fields>
                     <inputParameters>
                         <name>fieldApiName</name>
-                        <value/>
+                        <value />
                     </inputParameters>
                     <inputParameters>
                         <name>label</name>
-                        <value/>
+                        <value />
                     </inputParameters>
                     <inputParameters>
                         <name>objectApiName</name>
-                        <value/>
+                        <value />
                     </inputParameters>
                     <name>selected_account</name>
                 </fields>
@@ -77,31 +158,31 @@
         <fullName>Provider_Portal_Bulk_Claim_Processor</fullName>
     </flowDefinitions>
     <flowDefinitions>
-        <flows/>
+        <flows />
         <fullName>claim_status_updated_based_on_product_EXP_date</fullName>
     </flowDefinitions>
     <flowDefinitions>
-        <flows/>
+        <flows />
         <fullName>create_survey_from_external_platform</fullName>
     </flowDefinitions>
     <flowDefinitions>
-        <flows/>
+        <flows />
         <fullName>member_policy_rollup_memic_on_claim_line_item</fullName>
     </flowDefinitions>
     <flowDefinitions>
-        <flows/>
+        <flows />
         <fullName>platform_event_to_survey</fullName>
     </flowDefinitions>
     <flowDefinitions>
-        <flows/>
+        <flows />
         <fullName>pre_auth_escalation_and_queue_assignment</fullName>
     </flowDefinitions>
     <flowDefinitions>
-        <flows/>
+        <flows />
         <fullName>sfdc_default_ReportExport_Protection_Flow</fullName>
     </flowDefinitions>
     <flowDefinitions>
-        <flows/>
+        <flows />
         <fullName>special_notes</fullName>
     </flowDefinitions>
     <flowDefinitions>
@@ -164,12 +245,16 @@
         <fullName>take_a_survey</fullName>
     </flowDefinitions>
     <flowDefinitions>
-        <flows/>
+        <flows />
         <fullName>update_chatter_when_case_is_closed</fullName>
     </flowDefinitions>
     <flowDefinitions>
-        <flows/>
+        <flows />
         <fullName>update_null_type_values</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows />
+        <fullName>update_the_pre_auth_status</fullName>
     </flowDefinitions>
     <quickActions>
         <label><!-- LogACall --></label>
@@ -388,7 +473,8 @@
         </sections>
     </reportTypes>
     <reportTypes>
-        <description><!-- Program Item Progress Spring &apos;24 --></description>
+        <description
+    ><!-- Program Item Progress Spring &apos;24 --></description>
         <label><!-- Program Item Progress Spring &apos;24 --></label>
         <name>Program_Task_Progress_sfdcSESv60</name>
         <sections>
@@ -477,7 +563,8 @@
         </sections>
     </reportTypes>
     <reportTypes>
-        <description><!-- Program Item Progress Summer &apos;24 --></description>
+        <description
+    ><!-- Program Item Progress Summer &apos;24 --></description>
         <label><!-- Program Item Progress Summer &apos;24 --></label>
         <name>Program_Task_Progress_sfdcSESv61</name>
         <sections>
@@ -566,7 +653,8 @@
         </sections>
     </reportTypes>
     <reportTypes>
-        <description><!-- Orchestration Run Logs Spring &apos;24 --></description>
+        <description
+    ><!-- Orchestration Run Logs Spring &apos;24 --></description>
         <label><!-- Orchestration Run Logs Spring &apos;24 --></label>
         <name>flow_orchestration_log_ootb_crt_two_four_eight</name>
         <sections>
@@ -584,7 +672,8 @@
         </sections>
     </reportTypes>
     <reportTypes>
-        <description><!-- Orchestration Stage Runs Spring &apos;24 --></description>
+        <description
+    ><!-- Orchestration Stage Runs Spring &apos;24 --></description>
         <label><!-- Orchestration Stage Runs Spring &apos;24 --></label>
         <name>flow_orchestration_stage_run_ootb_crt_two_four_eight</name>
         <sections>
@@ -593,7 +682,8 @@
         </sections>
     </reportTypes>
     <reportTypes>
-        <description><!-- Orchestration Step Runs Spring &apos;24 --></description>
+        <description
+    ><!-- Orchestration Step Runs Spring &apos;24 --></description>
         <label><!-- Orchestration Step Runs Spring &apos;24 --></label>
         <name>flow_orchestration_step_run_ootb_crt_two_four_eight</name>
         <sections>
@@ -602,7 +692,8 @@
         </sections>
     </reportTypes>
     <reportTypes>
-        <description><!-- Orchestration Work Items Spring &apos;24 --></description>
+        <description
+    ><!-- Orchestration Work Items Spring &apos;24 --></description>
         <label><!-- Orchestration Work Items Spring &apos;24 --></label>
         <name>flow_orchestration_work_item_ootb_crt_two_four_eight</name>
         <sections>

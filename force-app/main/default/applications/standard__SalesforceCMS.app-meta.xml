@@ -18,6 +18,8 @@
     <tabs>claim_line_item__c</tabs>
     <tabs>Position__c</tabs>
     <tabs>Employee__c</tabs>
+    <tabs>Pre_Authorization_Request__c</tabs>
+    <tabs>Provider__c</tabs>
     <uiType>Lightning</uiType>
     <workspaceConfig>
         <mappings>
@@ -27,7 +29,13 @@
             <tab>Position__c</tab>
         </mappings>
         <mappings>
+            <tab>Pre_Authorization_Request__c</tab>
+        </mappings>
+        <mappings>
             <tab>Pre_Authorization__c</tab>
+        </mappings>
+        <mappings>
+            <tab>Provider__c</tab>
         </mappings>
         <mappings>
             <tab>claim__c</tab>

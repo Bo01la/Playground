@@ -2,10 +2,36 @@
 <PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
     <description
   >Grants full access to Healthcare Provider, Member Policy, and Pre-Authorization Request objects and fields.</description>
-    <hasActivationRequired>false</hasActivationRequired>
-    <label>Healthcare Pre-Auth Full Access</label>
-
-    <!-- Field Permissions: Member Policy -->
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>Pre_Authorization_Request__c.Approved_Amount__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>Pre_Authorization_Request__c.Provider__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>Pre_Authorization_Request__c.Requested_Amount__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>Provider__c.NPI_Number__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>Provider__c.Provider_Type__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>Provider__c.Status__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
     <fieldPermissions>
         <editable>true</editable>
         <field>member_policy__c.Policy_Number__c</field>
@@ -41,49 +67,16 @@
         <field>member_policy__c.total_consumed__c</field>
         <readable>true</readable>
     </fieldPermissions>
-
-    <!-- Field Permissions: Provider -->
-    <fieldPermissions>
-        <editable>true</editable>
-        <field>Provider__c.NPI_Number__c</field>
-        <readable>true</readable>
-    </fieldPermissions>
-    <fieldPermissions>
-        <editable>true</editable>
-        <field>Provider__c.Provider_Type__c</field>
-        <readable>true</readable>
-    </fieldPermissions>
-    <fieldPermissions>
-        <editable>true</editable>
-        <field>Provider__c.Status__c</field>
-        <readable>true</readable>
-    </fieldPermissions>
-
-    <!-- Field Permissions: Pre-Authorization Request -->
-    <fieldPermissions>
-        <editable>true</editable>
-        <field>Pre_Authorization_Request__c.Approved_Amount__c</field>
-        <readable>true</readable>
-    </fieldPermissions>
-    <fieldPermissions>
-        <editable>true</editable>
-        <field>Pre_Authorization_Request__c.Provider__c</field>
-        <readable>true</readable>
-    </fieldPermissions>
-    <fieldPermissions>
-        <editable>true</editable>
-        <field>Pre_Authorization_Request__c.Requested_Amount__c</field>
-        <readable>true</readable>
-    </fieldPermissions>
-
-    <!-- Object Permissions -->
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>Healthcare Pre-Auth Full Access</label>
     <objectPermissions>
         <allowCreate>true</allowCreate>
         <allowDelete>true</allowDelete>
         <allowEdit>true</allowEdit>
         <allowRead>true</allowRead>
         <modifyAllRecords>true</modifyAllRecords>
-        <object>member_policy__c</object>
+        <object>Pre_Authorization_Request__c</object>
+        <viewAllFields>false</viewAllFields>
         <viewAllRecords>true</viewAllRecords>
     </objectPermissions>
     <objectPermissions>
@@ -93,6 +86,7 @@
         <allowRead>true</allowRead>
         <modifyAllRecords>true</modifyAllRecords>
         <object>Provider__c</object>
+        <viewAllFields>false</viewAllFields>
         <viewAllRecords>true</viewAllRecords>
     </objectPermissions>
     <objectPermissions>
@@ -101,7 +95,8 @@
         <allowEdit>true</allowEdit>
         <allowRead>true</allowRead>
         <modifyAllRecords>true</modifyAllRecords>
-        <object>Pre_Authorization_Request__c</object>
+        <object>member_policy__c</object>
+        <viewAllFields>false</viewAllFields>
         <viewAllRecords>true</viewAllRecords>
     </objectPermissions>
 </PermissionSet>

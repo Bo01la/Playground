@@ -6,5 +6,4 @@
   >false</enableOmniSecondaryRoutingPriority>
     <enableOmniSkillsRouting>false</enableOmniSkillsRouting>
     <enableOmniStatusCapModel>false</enableOmniStatusCapModel>
-    <omniAutoLoginOption>RemainLoggedIn</omniAutoLoginOption>
 </OmniChannelSettings>

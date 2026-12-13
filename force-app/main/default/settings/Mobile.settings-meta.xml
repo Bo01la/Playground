@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8" ?>
 <MobileSettings xmlns="http://soap.sforce.com/2006/04/metadata">
     <dashboardMobile>
         <enableDashboardIPadApp>true</enableDashboardIPadApp>
@@ -12,7 +12,7 @@
     <enableImportContactFromDevice>true</enableImportContactFromDevice>
     <enableLandscapeSupportOnPhone>false</enableLandscapeSupportOnPhone>
     <enablePopulateNameManuallyInToday>false</enablePopulateNameManuallyInToday>
-    <enableS1EncryptedStoragePref2>true</enableS1EncryptedStoragePref2>
+    <enableS1EncryptedStoragePref2>false</enableS1EncryptedStoragePref2>
     <enableS1OfflinePref>true</enableS1OfflinePref>
     <enableUserCustomizationMH>false</enableUserCustomizationMH>
 </MobileSettings>

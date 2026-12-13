@@ -43,6 +43,7 @@ export default class MedicationCatalogPublisher extends LightningElement {
 
   handleSearchChange(e) {
     this.searchKey = e.target.value;
+    console.log(this.hasMedications);
   }
 
   get filteredMedications() {

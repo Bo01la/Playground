@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Parent policy relationship. --></help>
+    <label><!-- Member Policy --></label>
+    <name>Member_Policy__c</name>
+    <relationshipLabel><!-- Pre-Authorization Requests --></relationshipLabel>
+</CustomFieldTranslation>
