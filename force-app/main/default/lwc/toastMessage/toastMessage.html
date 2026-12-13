@@ -1,0 +1,32 @@
+<template>
+  <lightning-card
+    title="show different toast messages using Toast Message Event"
+    class="slds-p-around_medium"
+  >
+    <lightning-button-group class="slds-align_absolute-center">
+      <lightning-button
+        label="Success"
+        variant="success"
+        onclick={handleSuccess}
+      ></lightning-button>
+      <lightning-button
+        label="Error"
+        variant="destructive"
+        class="slds-m-left_x-small"
+        onclick={handleError}
+      ></lightning-button>
+      <lightning-button
+        label="Warning"
+        variant="neutral "
+        class="slds-m-left_x-small"
+        onclick={handleWarning}
+      ></lightning-button>
+      <lightning-button
+        label="Info"
+        variant="brand"
+        class="slds-m-left_x-small"
+        onclick={handleInfo}
+      ></lightning-button>
+    </lightning-button-group>
+  </lightning-card>
+</template>
